@@ -2203,5 +2203,447 @@
    }
   ]
  },
- "notation": {}
+ "notation": {
+  "2026": {
+   "annee": "2026",
+   "maj": "2026-12-28T14:55:09.493Z",
+   "notes": {
+    "2ES MAROC": {
+     "n": 5
+    },
+    "AB LOCATION": {
+     "n": 5
+    },
+    "ABS COMPETENCES": {
+     "n": 5
+    },
+    "AFDN": {
+     "n": 5
+    },
+    "AFRI SECURITE": {
+     "n": 5
+    },
+    "AFRIQUIA SMDC": {
+     "n": 5
+    },
+    "AGK PROCESS GARDIENNAGE": {
+     "n": 5
+    },
+    "AHL NAPHT": {
+     "n": 5
+    },
+    "AINSI MAROC": {
+     "n": 1
+    },
+    "AMAL GRAPHIC": {
+     "n": 5
+    },
+    "AMSPEC MOROCCO": {
+     "n": 5
+    },
+    "AON ACORE": {
+     "n": 5
+    },
+    "APAVE MAROC": {
+     "n": 5
+    },
+    "ARTIMEN": {
+     "n": 5
+    },
+    "ARTUS FLEX": {
+     "n": 5
+    },
+    "ARTUS INTERIM": {
+     "n": 5
+    },
+    "ATHENA SURVEILLANCE": {
+     "n": 5
+    },
+    "BANOU KARIM": {
+     "n": 5
+    },
+    "BATELEM SARL": {
+     "n": 5
+    },
+    "BELAKHDIM SBS": {
+     "n": 5
+    },
+    "BENSITEL": {
+     "n": 5
+    },
+    "BERLITZ CASABLANCA (LICORNE)": {
+     "n": 5
+    },
+    "BUREAU VERITAS": {
+     "n": 5
+    },
+    "C.F.S": {
+     "n": 5
+    },
+    "CABINET HAMDANI BUREAU D'ETUDES (CHBE)": {
+     "n": 5
+    },
+    "CADDY VOYAGES": {
+     "n": 5
+    },
+    "CADEAUX COLLECTIONS": {
+     "n": 5
+    },
+    "CAIDELEC": {
+     "n": 5
+    },
+    "CAP OFFICE": {
+     "n": 5
+    },
+    "CAPFI": {
+     "n": 5
+    },
+    "CARDONE": {
+     "n": 5
+    },
+    "CASALAB PALMIER": {
+     "n": 5
+    },
+    "CHOCOLUX": {
+     "n": 5
+    },
+    "CONNEXION JET TRANSPORT": {
+     "n": 5
+    },
+    "CTM MESSAGERIE": {
+     "n": 5
+    },
+    "DEKRA AUTOMOTIVE MAROC": {
+     "n": 5
+    },
+    "DELTA INDUSTRIE": {
+     "n": 5
+    },
+    "DR FNINI SALAH": {
+     "n": 5
+    },
+    "DR SABAH ESSERFATI": {
+     "n": 5
+    },
+    "EFFICIENCE ENGINEERING": {
+     "n": 5
+    },
+    "ELENACO": {
+     "n": 5
+    },
+    "ENI ENVIRONNEMENT": {
+     "n": 5
+    },
+    "EXPERT EYE ENGINEERING": {
+     "n": 5
+    },
+    "FIREPRO ENGINEERING": {
+     "n": 5
+    },
+    "FIRST INFORMATIQUE": {
+     "n": 5
+    },
+    "FLOWSERVE": {
+     "n": 5
+    },
+    "FLUID TRANSFER INTERNATIONAL": {
+     "n": 5
+    },
+    "FORVIS MAZARS": {
+     "n": 5
+    },
+    "FORVIS MAZARS CORPORAT": {
+     "n": 5
+    },
+    "FREEZER": {
+     "n": 5
+    },
+    "G4S MAROC": {
+     "n": 5
+    },
+    "GAMMA TRANSIT": {
+     "n": 5
+    },
+    "GARAGE MECANIQUE BOUNAGUA": {
+     "n": 5
+    },
+    "GDS": {
+     "n": 5
+    },
+    "GM ENGINEERING": {
+     "n": 1
+    },
+    "GRAPHSER": {
+     "n": 5
+    },
+    "HAYA PROTECT": {
+     "n": 5
+    },
+    "I2S TESTING": {
+     "n": 5
+    },
+    "INTERNATIONAL CONTROL AND INSPECTION COMPANY IC2": {
+     "n": 5
+    },
+    "INTERTEK LABTEST": {
+     "n": 5
+    },
+    "INTRITELEC SARL": {
+     "n": 5
+    },
+    "INWI": {
+     "n": 5
+    },
+    "ITTISSALAT AL MAGHRIB (IAM)": {
+     "n": 5
+    },
+    "ITURRI": {
+     "n": 5
+    },
+    "J.L INNOV": {
+     "n": 5
+    },
+    "JAMAIN BACO": {
+     "n": 5
+    },
+    "JOINT INSPECTION GROUP (JIG)": {
+     "n": 5
+    },
+    "L'ATELIER DU VOYAGE": {
+     "n": 5
+    },
+    "LABORATOIRE RIFKOUN": {
+     "n": 5
+    },
+    "LEADER LOCATION": {
+     "n": 5
+    },
+    "LENOS ENGINEERING": {
+     "n": 5
+    },
+    "LES EAUX MINERALES D'OULMES": {
+     "n": 5
+    },
+    "LOCAMAP": {
+     "n": 5
+    },
+    "LOTUS CLEAN": {
+     "n": 5
+    },
+    "MA NAVETTE": {
+     "n": 5
+    },
+    "MAGELECT": {
+     "n": 5
+    },
+    "MAISON OMARY": {
+     "n": 5
+    },
+    "MARSH": {
+     "n": 5
+    },
+    "MASTEING SERVICE SARL": {
+     "n": 5
+    },
+    "MBS TRANSPORT": {
+     "n": 5
+    },
+    "MCS ENGINEERING": {
+     "n": 5
+    },
+    "MEASUREMENT CONTROL CENTER (MCC)": {
+     "n": 5
+    },
+    "MENA SURVEY": {
+     "n": 5
+    },
+    "METALLIANCE DU SUD": {
+     "n": 5
+    },
+    "METROCONTROL INSTRUMENTS": {
+     "n": 5
+    },
+    "MIRI TRAVAUX": {
+     "n": 5
+    },
+    "MONARCH TRAVEL": {
+     "n": 5
+    },
+    "MONCOPIEUR SARLAU": {
+     "n": 5
+    },
+    "MONDIAL GARDIENNAGE": {
+     "n": 5
+    },
+    "MS OFFICE": {
+     "n": 5
+    },
+    "MUSTANG": {
+     "n": 5
+    },
+    "NEW PERFORMANCE MANAGEMENT (NPM)": {
+     "n": 5
+    },
+    "NORMATECH": {
+     "n": 5
+    },
+    "NOUS VOUS EVENT": {
+     "n": 5
+    },
+    "OLA ENERGY MAROC": {
+     "n": 5
+    },
+    "ONDA": {
+     "n": 5
+    },
+    "ORANGE": {
+     "n": 5
+    },
+    "OUAYTRAV SARLAU": {
+     "n": 5
+    },
+    "PEST CONTROL MAROC": {
+     "n": 5
+    },
+    "PLUXEE MAROC": {
+     "n": 5
+    },
+    "PNEURAMA": {
+     "n": 5
+    },
+    "POLLUCLEAN": {
+     "n": 5
+    },
+    "PORTNET": {
+     "n": 5
+    },
+    "POSE INDUSTRIE": {
+     "n": 5
+    },
+    "PREDICT": {
+     "n": 5
+    },
+    "PREDICT SARLAU": {
+     "n": 5
+    },
+    "PREV BAT NORD": {
+     "n": 5
+    },
+    "PRO CLEANERS MAROC": {
+     "n": 5
+    },
+    "PROLOGIS": {
+     "n": 5
+    },
+    "PROPETROLUB SERVICE": {
+     "n": 5
+    },
+    "PROTEC FEU": {
+     "n": 5
+    },
+    "PSE ENGINEERING": {
+     "n": 5
+    },
+    "PWC": {
+     "n": 5
+    },
+    "Q&Q CONTROL SERVICES MOROCCO": {
+     "n": 5
+    },
+    "REFINITIV LIMITED": {
+     "n": 5
+    },
+    "REMAR": {
+     "n": 5
+    },
+    "REMORQUES EQUIPEMENTS": {
+     "n": 5
+    },
+    "RIFAK IMP": {
+     "n": 5
+    },
+    "ROUTE FRERES TRANSPORT": {
+     "n": 5
+    },
+    "S2G - S.A.R.L": {
+     "n": 5
+    },
+    "SAFETY & SKILLS FOR YOU SARLAU": {
+     "n": 5
+    },
+    "SDTM": {
+     "n": 5
+    },
+    "SECAF CONSEIL SARL AU": {
+     "n": 5
+    },
+    "SERVOPRES": {
+     "n": 5
+    },
+    "SGS MOROCCO": {
+     "n": 5
+    },
+    "SIATRA": {
+     "n": 5
+    },
+    "SMMA COMMUNICATION": {
+     "n": 5
+    },
+    "SOCIETE MAROCAINE DE TRAVAIL TEMPORAIRE (MANPOWER)": {
+     "n": 5
+    },
+    "SOCIETE RADIO ELECTRONIQUE MARITIME (SOREMAR)": {
+     "n": 5
+    },
+    "SOCOTEC": {
+     "n": 5
+    },
+    "SOLUTION ELECTROMECANIQUE": {
+     "n": 5
+    },
+    "SRA AFRIQUE": {
+     "n": 5
+    },
+    "SRM SOUSS-MASSA": {
+     "n": 5
+    },
+    "SRMC": {
+     "n": 5
+    },
+    "STE BIN-GH CONSTRUCTION": {
+     "n": 5
+    },
+    "STE NOUVELLE IMPREMERIE LOPES": {
+     "n": 5
+    },
+    "STRATEGIC": {
+     "n": 5
+    },
+    "SURVEILLANCE.COM": {
+     "n": 5
+    },
+    "TITAN AERO": {
+     "n": 5
+    },
+    "TOTALENERGIES MARKETING MAROC S.A": {
+     "n": 5
+    },
+    "TOTALFRANCE": {
+     "n": 5
+    },
+    "TSG SOLUTIONS MAROC": {
+     "n": 5
+    },
+    "UNION AUTO SERVICE": {
+     "n": 5
+    },
+    "VEOS": {
+     "n": 5
+    },
+    "VIVO ENERGY MAROC S.A": {
+     "n": 5
+    }
+   }
+  }
+ }
 }
