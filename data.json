@@ -1,4 +1,2207 @@
 {
- "panel": null,
+ "panel": {
+  "maj": "2026-12-28T14:33:46.168Z",
+  "source": "Panel_fournisseurs_GSFS_28-12-2026.xlsx",
+  "fournisseurs": [
+   {
+    "id": "",
+    "nom": "2ES MAROC",
+    "activites": [
+     "Installation des systèmes de détection d'incendie"
+    ],
+    "contact": "Hicham",
+    "tel": "+212 675-993737",
+    "poste": "Responsable administratif et financier",
+    "fax": "",
+    "email": "contact@e2s.ma / ste.e2s@gmail.com",
+    "adresse": "Num 118 Bis Place de la mosquée Nouvelle Talborjt - Agadir, Maroc",
+    "ville": "Agadir",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000465",
+    "nom": "AB LOCATION",
+    "activites": [
+     "Transport en porte char"
+    ],
+    "contact": "MAFROUD ABDELLAH",
+    "tel": "+212 661-939367",
+    "poste": "Gérant",
+    "fax": "",
+    "email": "ab.location@hotmail.com",
+    "adresse": "61, avenue Lalla Yacout ang. bd Mostapha El Maani, 2° ét. n°85 Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FLO00503",
+    "nom": "ABS COMPETENCES",
+    "activites": [
+     "cabinet de conseil et de formation"
+    ],
+    "contact": "",
+    "tel": "+212 522-311442",
+    "poste": "",
+    "fax": "",
+    "email": "infos@abscompetences.com",
+    "adresse": "N° 39, rue de Lille -N°4- Emile Zola Belvédère",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000473",
+    "nom": "AFDN",
+    "activites": [
+     "Expertise en système hydrant"
+    ],
+    "contact": "Philippe NÉMON",
+    "tel": "+33630912770",
+    "poste": "Consultant",
+    "fax": "",
+    "email": "philippe.nemon@af-dn.com",
+    "adresse": "15 rue creuse 77760 Villiers sous Grez",
+    "ville": "Grez",
+    "pays": "France"
+   },
+   {
+    "id": "FL000030",
+    "nom": "AFRI SECURITE",
+    "activites": [
+     "Vente, distribution, l’installation et la maintenance d’extincteur et de matériel de sécurité incendie",
+     "Analyses et tests qualité émulseurs"
+    ],
+    "contact": "LAILA AZZAM",
+    "tel": "06.61.09.68.81 / 06.61.52.53.99",
+    "poste": "Commercial",
+    "fax": "05.21.00.02.59",
+    "email": "e.laraqui@afrisecurite.com",
+    "adresse": "BUSINESS CENTER central park immeuble A 5 éme étage bureau N 37",
+    "ville": "Mohammedia",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL90003",
+    "nom": "AFRIQUIA SMDC",
+    "activites": [
+     "Distribution de produits pétroliers"
+    ],
+    "contact": "Khalid Mouchtaki",
+    "tel": "+212 522-677700",
+    "poste": "Directeur général",
+    "fax": "+212 522-355556",
+    "email": "afriquia@akwagroup.com",
+    "adresse": "Km 7, route de Rabat, Aïn Sebaâ, 20250 Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000457",
+    "nom": "AGK PROCESS GARDIENNAGE",
+    "activites": [
+     "Gardiennage"
+    ],
+    "contact": "",
+    "tel": "05 22 98 11 13",
+    "poste": "",
+    "fax": "05 22 98 11 96",
+    "email": "",
+    "adresse": "59 rue El Khansa - ex Puvis de Chavanne Casablanca - Maroc",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000484",
+    "nom": "AHL NAPHT",
+    "activites": [
+     "Club de loisirs du secteur pétrolier"
+    ],
+    "contact": "",
+    "tel": "+212 522-982398",
+    "poste": "",
+    "fax": "",
+    "email": "",
+    "adresse": "42, rue Imam Mouslim, Oasis, Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "",
+    "nom": "AINSI MAROC",
+    "activites": [
+     "Nettoyage industriel"
+    ],
+    "contact": "Fayçal MENSOUR",
+    "tel": "+212 661-777165",
+    "poste": "Commercial",
+    "fax": "",
+    "email": "F.MENSOUR@ainsimaroc.com",
+    "adresse": "171, Bd la Résistance Résidence Azzahra Etage 1-Casablanca-Maroc",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000057",
+    "nom": "AMAL GRAPHIC",
+    "activites": [],
+    "contact": "",
+    "tel": "",
+    "poste": "",
+    "fax": "",
+    "email": "",
+    "adresse": "",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000451",
+    "nom": "AMSPEC MOROCCO",
+    "activites": [
+     "Inventaire de stock",
+     "Contrôle qualité et quantité de tout type de produits pétroliers (Test d'imprégnation …)"
+    ],
+    "contact": "Amina Touhami",
+    "tel": "+212669859528",
+    "poste": "Technical & account manager",
+    "fax": "",
+    "email": "Amina.Touhami@AmSpecGroup.Com",
+    "adresse": "153, Zone Industrielle, Sud Ouest, 2ème Etage Mohammedia, Morocco 28810",
+    "ville": "Mohammedia",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000483",
+    "nom": "AON ACORE",
+    "activites": [
+     "Courtage d'assurances"
+    ],
+    "contact": "Abderrahim Mehdi",
+    "tel": "+212 522-227190",
+    "poste": "Dirigeant",
+    "fax": "",
+    "email": "",
+    "adresse": "179, bd Moulay Hassan 1er, 1er étage, 20100 Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000017",
+    "nom": "APAVE MAROC",
+    "activites": [
+     "Contrôles non destructifs (CND)",
+     "Contrôle des appareils de levage",
+     "Protection cathodique | Contrôle & Maintenance",
+     "Test d’étanchéité"
+    ],
+    "contact": "BENZROU Khaoula",
+    "tel": "0661477069",
+    "poste": "Service ingénierie",
+    "fax": "",
+    "email": "khaoula.benzrou@apave.com",
+    "adresse": "Immeuble 5 - ZENITH MILLENIUM - 3ème Etage - SIDI MAAROUF",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000469",
+    "nom": "ARTIMEN",
+    "activites": [
+     "Menuiserie"
+    ],
+    "contact": "Roukbi Brahim",
+    "tel": "06 61 63 62 24",
+    "poste": "Gerant",
+    "fax": "",
+    "email": "artimen.artimen@gmail.com",
+    "adresse": "458 Bd La Grande Ceinture Ain Sebaa - Aîn-Sebaâ (AR)",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000050",
+    "nom": "ARTUS FLEX",
+    "activites": [
+     "Intérim et recrutement"
+    ],
+    "contact": "",
+    "tel": "+212 522-471347 / +212 522-295213",
+    "poste": "",
+    "fax": "",
+    "email": "contact@artus-maroc.ma",
+    "adresse": "145, avenue Hassan II, 20000 Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000049",
+    "nom": "ARTUS INTERIM",
+    "activites": [
+     "Intérim et recrutement"
+    ],
+    "contact": "Mohamed Mait",
+    "tel": "+212 520-212223",
+    "poste": "Directeur général",
+    "fax": "",
+    "email": "contact@artus-maroc.ma",
+    "adresse": "6, rue Bab Tamsna, angle rue Oum Kalthoum, Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000458",
+    "nom": "ATHENA SURVEILLANCE",
+    "activites": [
+     "Gardiennage"
+    ],
+    "contact": "",
+    "tel": "0522 482 371/381/367",
+    "poste": "",
+    "fax": "",
+    "email": "info@athena-surveillance.com",
+    "adresse": "51, Boulevard d’Anfa – Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000051",
+    "nom": "BANOU KARIM",
+    "activites": [],
+    "contact": "",
+    "tel": "",
+    "poste": "",
+    "fax": "",
+    "email": "",
+    "adresse": "",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FLO00505",
+    "nom": "BATELEM SARL",
+    "activites": [
+     "Construction des bâtiments et les travaux de génie civil"
+    ],
+    "contact": "Mostafa Laejaje",
+    "tel": "+212 523-287350",
+    "poste": "Dirigeant",
+    "fax": "+212 523-287349",
+    "email": "batelem2@menara.ma",
+    "adresse": "253, bloc B, Hassania II, El Alia, 28830 Mohammedia",
+    "ville": "Mohammedia",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FLOC000092",
+    "nom": "BELAKHDIM SBS",
+    "activites": [
+     "Dératisation Désinsectisation Désinfection"
+    ],
+    "contact": "",
+    "tel": "0522 664 776",
+    "poste": "",
+    "fax": "",
+    "email": "commercial.sbs@deratisation.ma",
+    "adresse": "225 Boulevard Chefchaouni Ain Sebaa, Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "",
+    "nom": "BENSITEL",
+    "activites": [
+     "Entretien des Espaces Verts"
+    ],
+    "contact": "",
+    "tel": "",
+    "poste": "",
+    "fax": "",
+    "email": "",
+    "adresse": "",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000468",
+    "nom": "BERLITZ CASABLANCA (Licorne)",
+    "activites": [
+     "Cours d'Anglais"
+    ],
+    "contact": "Nacira JAATIT",
+    "tel": "+212 620 034 089",
+    "poste": "Gerant",
+    "fax": "",
+    "email": "licorne@licornegroup.ma",
+    "adresse": "7 Rue des Papillons, Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "",
+    "nom": "BUREAU VERITAS",
+    "activites": [
+     "Contrôle des appareils de levage"
+    ],
+    "contact": "",
+    "tel": "05 22 54 35 40",
+    "poste": "Commercial & estimation engineer",
+    "fax": "",
+    "email": "contact.maroc@bureauveritas.com",
+    "adresse": "Imm Sigma 4ème étage La Colline 20520, Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000048",
+    "nom": "C.F.S",
+    "activites": [
+     "Vente, distribution, l’installation et la maintenance d’extincteur et de matériel de sécurité incendie"
+    ],
+    "contact": "Aziz Maichy",
+    "tel": "+212 648-287625",
+    "poste": "Gerant",
+    "fax": "",
+    "email": "azizmaichy@yahoo.fr",
+    "adresse": "16 Avenue Mly Abdallah 80 000 - Agadir - Maroc",
+    "ville": "Agadir",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000467",
+    "nom": "CABINET HAMDANI BUREAU D'ETUDES (CHBE)",
+    "activites": [
+     "Bureau d’études d’électricité"
+    ],
+    "contact": "Hamdani",
+    "tel": "0522 26 32 11",
+    "poste": "Gerant",
+    "fax": "0522 26 32 18",
+    "email": "cabinethamdani@gmail.com",
+    "adresse": "2, Rue Houcine Ibnou Ali (ex rue Murdoch) 20 000 CASABLANCA",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000012",
+    "nom": "CADDY VOYAGES",
+    "activites": [
+     "Agence de voyage et de tourisme"
+    ],
+    "contact": "Amina El Harti",
+    "tel": "0522261802-09-10 / +(212)6 65319483",
+    "poste": "Directrice commerciale",
+    "fax": "",
+    "email": "billetterie@caddyvoyages.ma / tourisme@caddyvoyages.ma",
+    "adresse": "45, Bd Mohamed Ben Abdellah Residence Belle Vue C Appt N°4",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000474",
+    "nom": "CADEAUX COLLECTIONS",
+    "activites": [
+     "Cadeaux d'entreprise"
+    ],
+    "contact": "",
+    "tel": "+212 661-536818",
+    "poste": "",
+    "fax": "",
+    "email": "contact@cadeauxcollections.com",
+    "adresse": "",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000032",
+    "nom": "CAIDELEC",
+    "activites": [
+     "Travaux d'installation électrique",
+     "Travaux sur les réseaux de télécommunications"
+    ],
+    "contact": "Z. Mourad",
+    "tel": "+212 662-569038",
+    "poste": "Commercial",
+    "fax": "0522988197",
+    "email": "infos@caidelec.com",
+    "adresse": "161 Zone Industrielle ZENATA 667 A, Ain Harrouda",
+    "ville": "Mohammedia",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000002",
+    "nom": "CAP OFFICE",
+    "activites": [
+     "Mobiliers"
+    ],
+    "contact": "MAATI ZITOUNE",
+    "tel": "+ 212 670 833 667",
+    "poste": "Directeur commercial",
+    "fax": "",
+    "email": "zitoune@cap-office.ma",
+    "adresse": "LOTISSEMENT AGDAL II RUE 2 N 163 AHL LOGHLAM",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "",
+    "nom": "CAPFI",
+    "activites": [
+     "Équipement de Protection Individuelle (EPI)"
+    ],
+    "contact": "Abdelfettah Bennani",
+    "tel": "+212 522-242425 / +212 522-407372",
+    "poste": "Directeur général",
+    "fax": "+212 522-406179",
+    "email": "info@capfi-maroc.com",
+    "adresse": "1, rue Moujahid Chenguiti, Belvédère, 20300 Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000018",
+    "nom": "CARDONE",
+    "activites": [
+     "Fournitures de bureau"
+    ],
+    "contact": "Reda SEFRIOUI",
+    "tel": "05 22 316 317",
+    "poste": "Directeur développement",
+    "fax": "05 22 300 457",
+    "email": "reda@cardonebureau.com",
+    "adresse": "23 RUE MOHAMED DIOURI",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL00495",
+    "nom": "CASALAB PALMIER",
+    "activites": [
+     "Laboratoire d'analyses médicales"
+    ],
+    "contact": "",
+    "tel": "+212 522-988383 / +212 522-236717",
+    "poste": "",
+    "fax": "+212 522-236729",
+    "email": "contact@casalabpalmier.com",
+    "adresse": "50, rue El Mourtada, Palmier, 20100 Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FLOC00510",
+    "nom": "CHOCOLUX",
+    "activites": [
+     "CONFISEUR (CONFISERIE ET CHOCOLAT EN DETAIL)"
+    ],
+    "contact": "BOUBRY Karima",
+    "tel": "0666836699",
+    "poste": "Gérante",
+    "fax": "",
+    "email": "boubkry.karima19@gmail.com",
+    "adresse": "RUE DES MARCHE N° 37 MAARIF",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000021",
+    "nom": "CONNEXION JET TRANSPORT",
+    "activites": [
+     "Transport du personnel"
+    ],
+    "contact": "Fouad Moundir",
+    "tel": "06.06.01.33.33",
+    "poste": "Gerant",
+    "fax": "08.08.52.02.27",
+    "email": "connexion.jet@gmail.com",
+    "adresse": "Bd aboubaker Centre Ben Omar Imm A, 2éme étage N°9, SIDI MAAROUF",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000029",
+    "nom": "CTM MESSAGERIE",
+    "activites": [
+     "Transport de messagerie et de marchandises"
+    ],
+    "contact": "Kamilia DOUBI",
+    "tel": "0520.42.90.56 / +212 644-000738",
+    "poste": "Commercial",
+    "fax": "",
+    "email": "doubi@ctm-messagerie.ma",
+    "adresse": "13,5 km autoroute casa-rabat Sidi Bernoussi",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000026",
+    "nom": "DEKRA AUTOMOTIVE MAROC",
+    "activites": [
+     "Contrôle technique de véhicules"
+    ],
+    "contact": "KHEIR Anass",
+    "tel": "05 22 09 05 90",
+    "poste": "Direction expertise",
+    "fax": "",
+    "email": "exp.dam.ma@dekra.com",
+    "adresse": "85 BOULEVARD OUED SEBOU OULFA , Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000019",
+    "nom": "DELTA INDUSTRIE",
+    "activites": [
+     "Peinture et revêtements"
+    ],
+    "contact": "H. abdelaziz",
+    "tel": "0523305255 / +212 661-160297",
+    "poste": "Gerant",
+    "fax": "",
+    "email": "deltaindustrie.maroc@gmail.com",
+    "adresse": "Parc plazza1 imm H2 appt 6 3éme étage",
+    "ville": "Mohammedia",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FLO00506",
+    "nom": "Dr FNINI Salah",
+    "activites": [
+     "Médecin Spécialiste des maladies et chirurgie ORL"
+    ],
+    "contact": "cabinet",
+    "tel": "+212 528-827915",
+    "poste": "",
+    "fax": "",
+    "email": "",
+    "adresse": "Imm Oubidar rue Maraakech Quartier industriel AGADIR 80020",
+    "ville": "Agadir",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000055",
+    "nom": "Dr SABAH ESSERFATI",
+    "activites": [
+     "Médecine du travail"
+    ],
+    "contact": "Dr Sabah Esserfati",
+    "tel": "+212 528-825699",
+    "poste": "Médecin",
+    "fax": "",
+    "email": "",
+    "adresse": "Agadir Bay Technopole 2, bloc C, 3e étage, n° CB307, Founty, 80010 Agadir",
+    "ville": "Agadir",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000475",
+    "nom": "EFFICIENCE ENGINEERING",
+    "activites": [
+     "Mise à disposition de superviseurs HSE"
+    ],
+    "contact": "Samah KHARIF",
+    "tel": "+212 522 67 34 33",
+    "poste": "Commerciale",
+    "fax": "",
+    "email": "s.kharif@efficience-eng.com",
+    "adresse": "106 residence badr 2 eme etage n°2 ain sebaa - Aîn-Sebaâ (AR)",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000037",
+    "nom": "ELENACO",
+    "activites": [
+     "Travaux d'installation électrique",
+     "Travaux sur les réseaux de télécommunications"
+    ],
+    "contact": "Aissa Lachfar",
+    "tel": "05 23 32 02 08 / +212 661-490498",
+    "poste": "Gerant",
+    "fax": "05 23 32 02 07",
+    "email": "contact@elenaco-ma.com",
+    "adresse": "COMPLEXE RESIDENTIEL PARC PLAZA 1; IMM 1 BUREAU 9 , Mohammedia",
+    "ville": "Mohammedia",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FLO00508",
+    "nom": "ENI ENVIRONNEMENT",
+    "activites": [
+     "Nettoyage industriel et tertiaire, Facility Management et services environnementaux"
+    ],
+    "contact": "Naoufal SGHIR",
+    "tel": "+212 661-832710",
+    "poste": "Commercial",
+    "fax": "",
+    "email": "n.sghir@eni.ma",
+    "adresse": "290, Lot Zoubir, Quartier El Oulfa, Lissassfa Hay Hassani",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000003",
+    "nom": "EXPERT EYE ENGINEERING",
+    "activites": [
+     "Ingénierie & Gestion Projets"
+    ],
+    "contact": "Karim Boukhizou",
+    "tel": "05 22 49 00 93 / 05 22 22 28 54 / +212 661-116606",
+    "poste": "Responsable développement",
+    "fax": "",
+    "email": "experteye@experteye.ma",
+    "adresse": "199 Bd Zerktouni 5éme Etg Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000013",
+    "nom": "FIREPRO ENGINEERING",
+    "activites": [
+     "Vente, distribution, l’installation et la maintenance d’extincteur et de matériel de sécurité incendie"
+    ],
+    "contact": "SABIH Samah",
+    "tel": "00212 522 60 14 27",
+    "poste": "Commercial & estimation engineer",
+    "fax": "00212 522 60 65 19",
+    "email": "info@firepromaroc.com",
+    "adresse": "23-25 Rue Aimé Ferraud Ain Borja",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000044",
+    "nom": "FIRST INFORMATIQUE",
+    "activites": [
+     "Produits et services informatiques et télécommunication"
+    ],
+    "contact": "HIND KHOUYYI",
+    "tel": "+212 66 61 76 14 24",
+    "poste": "Commercial",
+    "fax": "",
+    "email": "h.khouyyi@firstinformatique.ma",
+    "adresse": "3eme Etage Tour Atlas, Place Zellaqa, Bd Zayid Ou Hmad, Casablanca 20000",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "",
+    "nom": "FLOWSERVE",
+    "activites": [
+     "Maintenance des pompes"
+    ],
+    "contact": "",
+    "tel": "+212 5 23 34 53 77.",
+    "poste": "Commercial",
+    "fax": "",
+    "email": "W-8@flowserve.com",
+    "adresse": "Parc Medz , Lot 31, Commune de Moulay Abdellah, Jorf Lasfar - Maroc",
+    "ville": "El Jadida",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000471",
+    "nom": "FLUID TRANSFER INTERNATIONAL",
+    "activites": [
+     "Conception, fabrication et commercialisation d'équipements d'avitaillement"
+    ],
+    "contact": "",
+    "tel": "+44 (0) 1453 833381",
+    "poste": "",
+    "fax": "",
+    "email": "enquiries@fluidtransfergroup.com",
+    "adresse": "Fluid Transfer International Limited Nailsworth Mills Estate Avening Road Nailsworth Stroud GL6 0BS",
+    "ville": "",
+    "pays": "United Kingdom"
+   },
+   {
+    "id": "FL000014",
+    "nom": "FORVIS MAZARS",
+    "activites": [
+     "Audit financier, conseil, expertise comptable"
+    ],
+    "contact": "Souad EL HAMDI",
+    "tel": "05 22 423 423 / +212 660-128987",
+    "poste": "Partner/legal services",
+    "fax": "05 22 423 400",
+    "email": "souad.elhamdi@forvismazars.com",
+    "adresse": "76, Bd Abdelmoumen - Résidence Koutoubia 20360",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000491",
+    "nom": "FORVIS MAZARS CORPORAT",
+    "activites": [
+     "Audit financier, conseil, expertise comptable"
+    ],
+    "contact": "",
+    "tel": "+212 522-423423",
+    "poste": "",
+    "fax": "+212 522-423400",
+    "email": "",
+    "adresse": "Avia Business Center, bd Sidi Abdellah Cherif, 20360 Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL0000037",
+    "nom": "FREEZER",
+    "activites": [
+     "Froid, climatisation, installations et montage du matériel frigorifique"
+    ],
+    "contact": "Mouhcine Ayad",
+    "tel": "+212 660-009607",
+    "poste": "Gerant",
+    "fax": "",
+    "email": "m.ayad@freezer.ma",
+    "adresse": "03 Rue AIT OURIR BOULVARD MOULAY YOUSSEF CASABLANCA",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000010",
+    "nom": "G4S MAROC",
+    "activites": [
+     "Gardiennage"
+    ],
+    "contact": "Mohamed AHRABARE",
+    "tel": "05 22 49 74 00 / +212 666-147881",
+    "poste": "Commercial",
+    "fax": "05 22 49 74 00",
+    "email": "mohamed.ahrabare@ma.g4s.com",
+    "adresse": "24, Lot la Colline II Casablanca, Maroc",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000466",
+    "nom": "GAMMA TRANSIT",
+    "activites": [
+     "Transitaire"
+    ],
+    "contact": "Nezha Karimy",
+    "tel": "(+212) 0661 91 44 65",
+    "poste": "Gestion commerciale",
+    "fax": "",
+    "email": "n.karimy@gammatransit.com",
+    "adresse": "304 PHILIPS BUSINESS CENTER BD Med V ETAGE 3 APPT 301 R/N, Casablanca, Maroc",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL00092",
+    "nom": "GARAGE MECANIQUE BOUNAGUA",
+    "activites": [
+     "Mécanique de véhicules",
+     "Fournitures et Maintenance industrielle et pétrolière"
+    ],
+    "contact": "Abdelghafour Bounaga",
+    "tel": "+212 601-783025",
+    "poste": "Commercial",
+    "fax": "",
+    "email": "bonagaabdallah@gmail.com",
+    "adresse": "Rue Ibn ElArabi, Agadir 80000",
+    "ville": "Agadir",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000450",
+    "nom": "GDS",
+    "activites": [
+     "Entretien des Espaces Verts"
+    ],
+    "contact": "Karim Chaqroun",
+    "tel": "05-22-49-02-43",
+    "poste": "Gerant",
+    "fax": "",
+    "email": "gds@gdholdingsa.com",
+    "adresse": "4-6, rue Melouia (ex Lapébie), 20000 Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000022",
+    "nom": "GM ENGINEERING",
+    "activites": [
+     "Mécanique de véhicules"
+    ],
+    "contact": "IBTISSAM BOUGTIB",
+    "tel": "+212 6 61 28 76 91",
+    "poste": "Assistante commercial",
+    "fax": "",
+    "email": "commercials@gmengineering.ma / achats@gmengineering.ma",
+    "adresse": "Z.I OULED HADDA, PROVINCE MEDIOUNA -BP 101 TIT MELLIL, 29640",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000052",
+    "nom": "GRAPHSER",
+    "activites": [],
+    "contact": "",
+    "tel": "",
+    "poste": "",
+    "fax": "",
+    "email": "",
+    "adresse": "Lot N°139, Lotis. Ijennane, Safi",
+    "ville": "Safi",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000455",
+    "nom": "HAYA PROTECT",
+    "activites": [
+     "Dératisation Désinsectisation Désinfection"
+    ],
+    "contact": "Zoubair Elmoutaouakil",
+    "tel": "+212661168795",
+    "poste": "Directeur général",
+    "fax": "",
+    "email": "haya.protect@gmail.com",
+    "adresse": "",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000007",
+    "nom": "I2S TESTING",
+    "activites": [
+     "Contrôles non destructifs (CND)",
+     "Contrôle des appareils de levage",
+     "Protection cathodique | Contrôle & Maintenance",
+     "Test d’étanchéité"
+    ],
+    "contact": "Ali AJABLI",
+    "tel": "212(0)5 23 27 17 97 / + 212 (0) 6 67 65 01 55",
+    "poste": "Responsable administratif et financier",
+    "fax": "212(0)5 23 31 72 03",
+    "email": "dt@i2s-testing.com",
+    "adresse": "BD MOHAMED ZERKTOUNI JALAL PARK BU N°25 ETG 7 QUARTIER DU PARC",
+    "ville": "Mohammedia",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000031",
+    "nom": "INTERNATIONAL CONTROL AND INSPECTION COMPANY IC2",
+    "activites": [
+     "Contrôles non destructifs (CND)"
+    ],
+    "contact": "Ayoub el mouden",
+    "tel": "+212679394242",
+    "poste": "Commercial",
+    "fax": "",
+    "email": "Contact@IC2.ma",
+    "adresse": "Lotissement El Wahda Bloc H Nr 587 - Laayoune (M)",
+    "ville": "Laâyoune et Kénitra",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000452",
+    "nom": "INTERTEK LABTEST",
+    "activites": [
+     "Inventaire de stock"
+    ],
+    "contact": "Abderrahim ElAzzouzy",
+    "tel": "0522298181",
+    "poste": "Gerant",
+    "fax": "0522298190",
+    "email": "info.casablanca.gs@intertek.com",
+    "adresse": "route 110 (par Chefchaouni) , lot. Saadi n° 20, 4° étg. - Q.I., Ain Sebaâ - 20250 - Casablanca - Morocco",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000444",
+    "nom": "INTRITELEC SARL",
+    "activites": [
+     "Travaux d'installation électrique"
+    ],
+    "contact": "",
+    "tel": "+212 661-693138",
+    "poste": "",
+    "fax": "",
+    "email": "",
+    "adresse": "N°04, Hay Dar Elatfal, 84000 Tata",
+    "ville": "Tata",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000462",
+    "nom": "INWI",
+    "activites": [
+     "Service de télécommunication"
+    ],
+    "contact": "",
+    "tel": "0529000220",
+    "poste": "",
+    "fax": "",
+    "email": "BO-eshop@inwi.ma",
+    "adresse": "Blvd Sidi Mohamed Ben Abdellah, Marina Shopping Centre, Casablanca, Maroc",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000460",
+    "nom": "ITTISSALAT AL MAGHRIB (IAM)",
+    "activites": [
+     "Service de télécommunication"
+    ],
+    "contact": "EL AANDI Touria",
+    "tel": "0661 99 86 59",
+    "poste": "Ingénieur commercial senior",
+    "fax": "",
+    "email": "t.elaandi@iam.ma",
+    "adresse": "Avenue Annakhil, Hay Riad, Rabat, Maroc",
+    "ville": "Rabat",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000472",
+    "nom": "ITURRI",
+    "activites": [
+     "Conception, fabrication et commercialisation d'équipements d'avitaillement"
+    ],
+    "contact": "",
+    "tel": "05 22 67 49 02",
+    "poste": "",
+    "fax": "",
+    "email": "iturri.maroc@menara.ma",
+    "adresse": "Parc D'Activite Oukacha, Casablanca 20100",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL0000036",
+    "nom": "J.L INNOV",
+    "activites": [
+     "Fabrication et distribution des produits cosmetiques alimentaires et d'hygiene corporelle"
+    ],
+    "contact": "Mbarek Sassi Leila",
+    "tel": "0661338399",
+    "poste": "Gerant",
+    "fax": "",
+    "email": "leila.ms@jl-innov.com",
+    "adresse": "N° 330 Imm Avocat Etg 3 Av Hassan Ii - Agadir",
+    "ville": "Agadir",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000028",
+    "nom": "JAMAIN BACO",
+    "activites": [
+     "Nettoyage industriel"
+    ],
+    "contact": "Hajar Dagh",
+    "tel": "0522709906 / +212 661-130172",
+    "poste": "Commercial",
+    "fax": "0522 709 023",
+    "email": "commercial@jamainbaco.com",
+    "adresse": "153 Rue Mohamed Erradi Zone Industrielle Moulay Rachid",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "GB002",
+    "nom": "JOINT INSPECTION GROUP (JIG)",
+    "activites": [
+     "Standards et inspections de l'avitaillement aviation"
+    ],
+    "contact": "",
+    "tel": "",
+    "poste": "",
+    "fax": "",
+    "email": "info@jig.org",
+    "adresse": "9 Caxton House, Broad Street, Cambourne, CB23 6JN",
+    "ville": "Cambridgeshire",
+    "pays": "United Kingdom"
+   },
+   {
+    "id": "FL000479",
+    "nom": "L'ATELIER DU VOYAGE",
+    "activites": [
+     "Agence de voyage et de tourisme"
+    ],
+    "contact": "Intissare Hachmaoui",
+    "tel": "+212 662 79 27 53",
+    "poste": "Account manager",
+    "fax": "",
+    "email": "marketingcasa1@satgurutravel.com",
+    "adresse": "57, Rue Jean Jaurès, Quartier Gauthier, 20100 Casablanca, Morocco",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000480",
+    "nom": "LABORATOIRE RIFKOUN",
+    "activites": [
+     "Laboratoire d'analyses médicales"
+    ],
+    "contact": "Dr Abdelmajid Rifkoun",
+    "tel": "+212 528-844884 / +212 662-150080",
+    "poste": "Directeur",
+    "fax": "+212 528-844889",
+    "email": "laborifkoun@yahoo.fr",
+    "adresse": "74, rue Tarablous, angle rue Oujda, 80000 Agadir",
+    "ville": "Agadir",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000490",
+    "nom": "LEADER LOCATION",
+    "activites": [
+     "Location longue durée de véhicules"
+    ],
+    "contact": "Abderrahim Bachiri",
+    "tel": "+212 522-460321",
+    "poste": "Directeur général",
+    "fax": "+212 522-316719",
+    "email": "lld@leader-location.ma",
+    "adresse": "Km 12, autoroute Casa-Rabat, sortie Al Qods, 20610 Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000004",
+    "nom": "LENOS ENGINEERING",
+    "activites": [
+     "Ingénierie & Gestion Projets"
+    ],
+    "contact": "Sara ESSALMOUNI",
+    "tel": "+212 5 23 30 46 54",
+    "poste": "Commercial",
+    "fax": "+212 5 23 31 90 60",
+    "email": "lenos@lenos.ma",
+    "adresse": "Parc Plaza 1, Imm G2, N°12, Angle Bd Youssef Ibn Tachfine et Yaacoub Mansour",
+    "ville": "Mohammedia",
+    "pays": "Maroc"
+   },
+   {
+    "id": "LESEAUXMINERA",
+    "nom": "LES EAUX MINERALES D'OULMES",
+    "activites": [
+     "Eaux minérales et boissons"
+    ],
+    "contact": "Naoufel Jellal",
+    "tel": "+212 522-334742",
+    "poste": "Directeur général délégué",
+    "fax": "+212 522-334752",
+    "email": "sidiali@oulmes.ma",
+    "adresse": "Zone industrielle de Bouskoura, 20180 Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000463",
+    "nom": "LOCAMAP",
+    "activites": [
+     "Transport du personnel"
+    ],
+    "contact": "",
+    "tel": "+212-522541502",
+    "poste": "",
+    "fax": "+212-522541499",
+    "email": "",
+    "adresse": "358, bd Mohammed V , rés. L'excellence, 4° étg. 20300 Casablanca - Maroc",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "",
+    "nom": "LOTUS CLEAN",
+    "activites": [
+     "Entretien des Espaces Verts",
+     "Dératisation Désinsectisation Désinfection"
+    ],
+    "contact": "Mohamed Nadifi",
+    "tel": "+212-528235738",
+    "poste": "Gerant",
+    "fax": "",
+    "email": "scecompt.lotusgroupe@gmail.com",
+    "adresse": "Rue Ibn Al Arabi n° 2 - 1° étg. imm. Bounite, Q.I. 80000 Agadir - Maroc",
+    "ville": "Agadir",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000464",
+    "nom": "MA NAVETTE",
+    "activites": [
+     "Transport du personnel"
+    ],
+    "contact": "",
+    "tel": "+212 (0) 5 22 27 46 87",
+    "poste": "",
+    "fax": "",
+    "email": "booking@ma-navette.com",
+    "adresse": "Espace des arts, Immeuble Alliance, Bâtiment A, N°281, Boulevard Yaacoub El Mansour, 5 ème étage, Casablanca, Morocco",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000446",
+    "nom": "MAGELECT",
+    "activites": [
+     "Travaux d'installation électrique"
+    ],
+    "contact": "Mohamed erragie",
+    "tel": "+212 661-992800",
+    "poste": "Commercial",
+    "fax": "",
+    "email": "magelect@menara.ma",
+    "adresse": "22, rue de Vimy 20300 Casablanca - Maroc",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000045",
+    "nom": "MAISON OMARY",
+    "activites": [],
+    "contact": "",
+    "tel": "",
+    "poste": "",
+    "fax": "",
+    "email": "",
+    "adresse": "",
+    "ville": "",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000053",
+    "nom": "MARSH",
+    "activites": [
+     "Courtage d'assurances"
+    ],
+    "contact": "Mehdi Tazi",
+    "tel": "+212 522-478600",
+    "poste": "Directeur général",
+    "fax": "+212 522-263139",
+    "email": "information@beassur-marsh.com",
+    "adresse": "409, route d'El Jadida, Oasis, 20410 Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000445",
+    "nom": "MASTEING SERVICE SARL",
+    "activites": [],
+    "contact": "",
+    "tel": "",
+    "poste": "",
+    "fax": "",
+    "email": "",
+    "adresse": "",
+    "ville": "Laâyoune",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000454",
+    "nom": "MBS TRANSPORT",
+    "activites": [
+     "Transport du personnel"
+    ],
+    "contact": "",
+    "tel": "+212 5 39 93 61 57",
+    "poste": "Commercial",
+    "fax": "",
+    "email": "info@mbs-ma.com",
+    "adresse": "HAY BENKIRANE RUE 11 N 1, TANGER, Maroc",
+    "ville": "Tanger",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000008",
+    "nom": "MCS ENGINEERING",
+    "activites": [
+     "Vente et installation de cameras de surveillance",
+     "Étalonnage des équipements de mesure"
+    ],
+    "contact": "Soukaina ABOUELFATH",
+    "tel": "212523304402 / 212523301681 / 212662074078",
+    "poste": "Commercial",
+    "fax": "212523304404",
+    "email": "contact@mcs.ma / sales@mcs.ma / info@mcs.ma",
+    "adresse": "Central Park Imm M n°21",
+    "ville": "Mohammedia",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000459",
+    "nom": "MEASUREMENT CONTROL CENTER (MCC)",
+    "activites": [
+     "Protection cathodique | Contrôle & Maintenance"
+    ],
+    "contact": "",
+    "tel": "+212 523 32 31 58",
+    "poste": "",
+    "fax": "",
+    "email": "mcc@mccmaroc.ma",
+    "adresse": "187 BD d'Accra lotissement La colline 28820 Mohammedia - Maroc",
+    "ville": "Mohammedia",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000453",
+    "nom": "MENA SURVEY",
+    "activites": [
+     "Inventaire de stock"
+    ],
+    "contact": "AMINE DAKHAL",
+    "tel": "",
+    "poste": "Technical & account manager",
+    "fax": "",
+    "email": "info@surveymena.com",
+    "adresse": "Lot Amal N 110 Rdc - Mohammedia (M)",
+    "ville": "Mohammedia",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL00030",
+    "nom": "METALLIANCE DU SUD",
+    "activites": [
+     "Fournitures et Maintenance industrielle et pétrolière"
+    ],
+    "contact": "Salah MAAZOUZI",
+    "tel": "+212 666-577772",
+    "poste": "Gerant",
+    "fax": "",
+    "email": "info@metalliance-sud.com",
+    "adresse": "Av Sahel Alghazi Magasin N°03 Hay Ben Aanfar Ait Melloul-Lqliaa",
+    "ville": "Agadir",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000025",
+    "nom": "METROCONTROL INSTRUMENTS",
+    "activites": [
+     "Étalonnage des équipements de mesure"
+    ],
+    "contact": "M. idrissi",
+    "tel": "05 28 22 66 10",
+    "poste": "Directeur commercial",
+    "fax": "",
+    "email": "mcimarches@gmail.com",
+    "adresse": "3 Av Ahmed Al Mansour Eddahbi Cite Dakhla - Agadir (M)",
+    "ville": "Agadir",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000011",
+    "nom": "MIRI TRAVAUX",
+    "activites": [
+     "Peinture de batiment"
+    ],
+    "contact": "miri redouane",
+    "tel": "522343107",
+    "poste": "Directeur commercial",
+    "fax": "",
+    "email": "miri_travaux@yahoo.fr",
+    "adresse": "Résid Robert Angle Bd Chefchaouni et Abdalhamid bnou badis Etg 3 Apt n° 13 Ain Sebaa",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000015",
+    "nom": "MONARCH TRAVEL",
+    "activites": [
+     "Agence de voyage et de tourisme"
+    ],
+    "contact": "Houda ELFENTANI",
+    "tel": "212522 47 00 70",
+    "poste": "Commercial",
+    "fax": "",
+    "email": "f.houda@monarchtravel.com",
+    "adresse": "15 RUE NAJIB MAHFOUD GAUTHIER",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000100",
+    "nom": "MONCOPIEUR SARLAU",
+    "activites": [
+     "Vente et location de photocopieurs"
+    ],
+    "contact": "",
+    "tel": "+212 522-401708",
+    "poste": "",
+    "fax": "",
+    "email": "contact@moncopieur.ma",
+    "adresse": "194, bd Ba Hmad, 20300 Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000456",
+    "nom": "MONDIAL GARDIENNAGE",
+    "activites": [
+     "Gardiennage"
+    ],
+    "contact": "Mahrar Hafid",
+    "tel": "+212 522 99 31 21",
+    "poste": "Gerant",
+    "fax": "",
+    "email": "contact@mondialservice.ma",
+    "adresse": "Bd Brahim Roudani, Centre « NADIA », Imm II N° 9 – Casablanca, Maroc",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000486",
+    "nom": "MS OFFICE",
+    "activites": [
+     "Fournitures de bureau"
+    ],
+    "contact": "Merieme Erranani",
+    "tel": "+212 522-240306",
+    "poste": "Dirigeante",
+    "fax": "",
+    "email": "contact@msoffice.ma",
+    "adresse": "37, rue Mohamed Loutbane, mag. 39 bis, Belvédère, 20300 Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "",
+    "nom": "MUSTANG",
+    "activites": [
+     "Équipement de Protection Individuelle (EPI)"
+    ],
+    "contact": "Siegfried Rouan",
+    "tel": "+212 522-726466",
+    "poste": "Directeur général",
+    "fax": "+212 522-726263",
+    "email": "infos@mustang.ma",
+    "adresse": "90, Z.I. Ben Msik, Sidi Othman, 20450 Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000492",
+    "nom": "NEW PERFORMANCE MANAGEMENT (NPM)",
+    "activites": [
+     "cabinet de conseil et de formation"
+    ],
+    "contact": "Zakaria Rachchad",
+    "tel": "+212 663-058929",
+    "poste": "Directeur général",
+    "fax": "",
+    "email": "info@cabinetnpm.com",
+    "adresse": "12000 Témara",
+    "ville": "Témara",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000016",
+    "nom": "NORMATECH",
+    "activites": [
+     "Fourniture de matériels pétroliers"
+    ],
+    "contact": "TAIFOURI",
+    "tel": "05.22.99.13.03 +212 661-042929",
+    "poste": "Dg",
+    "fax": "",
+    "email": "contact@normatech.ma",
+    "adresse": "14,rue Anaouras ferme Bretonne Beausejour - Casablanca 20200",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FLOC00509",
+    "nom": "NOUS VOUS EVENT",
+    "activites": [
+     "SPECTACLES, FESTIVALS ARTISTIQUES (ENTREPRENEUR DE"
+    ],
+    "contact": "Rachid Ouadghiri",
+    "tel": "+212 661-688288",
+    "poste": "Founder",
+    "fax": "",
+    "email": "nousvouscom@gmail.com",
+    "adresse": "RIAD SOFIA GROUPE GH5 E2 M9 LISSASFA",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL90004",
+    "nom": "OLA ENERGY MAROC",
+    "activites": [
+     "Distribution de produits pétroliers"
+    ],
+    "contact": "Ramzi Salim Abuojaylah",
+    "tel": "+212 522-509400 / +212 522-509473",
+    "poste": "Directeur général",
+    "fax": "+212 522-509516",
+    "email": "info.maroc@olaenergy.com",
+    "adresse": "Zénith Millénium, imm. 7, Lot. Attaoufik, Sidi Maarouf, 20190 Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL0000038",
+    "nom": "ONDA",
+    "activites": [
+     "Gestion des aéroports"
+    ],
+    "contact": "Adel El Fakir",
+    "tel": "+212 522-539040",
+    "poste": "Directeur général",
+    "fax": "+212 522-539901",
+    "email": "",
+    "adresse": "Aéroport Mohammed V, BP 52, 27000 Nouaceur",
+    "ville": "Nouaceur",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000461",
+    "nom": "ORANGE",
+    "activites": [
+     "Service de télécommunication"
+    ],
+    "contact": "Asmae Kassab",
+    "tel": "212664599913",
+    "poste": "Ingénieur commercial",
+    "fax": "",
+    "email": "asmae.kassab@orange.com",
+    "adresse": "Lotissement La Colline, Immeuble 4 Temps, Entrée A Sidi Maârouf Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL00443",
+    "nom": "OUAYTRAV SARLAU",
+    "activites": [
+     "Travaux divers"
+    ],
+    "contact": "",
+    "tel": "+212 666-156271",
+    "poste": "",
+    "fax": "",
+    "email": "",
+    "adresse": "40000 Marrakech",
+    "ville": "Marrakech",
+    "pays": "Maroc"
+   },
+   {
+    "id": "",
+    "nom": "PEST CONTROL MAROC",
+    "activites": [
+     "Dératisation Désinsectisation Désinfection"
+    ],
+    "contact": "Driss AlAzemmouri",
+    "tel": "+212 522-296757 / +212 666-958097",
+    "poste": "Gérant",
+    "fax": "+212 522-296776",
+    "email": "contact@pestcontrolmaroc.com",
+    "adresse": "80, rue Haj Omar Riffi, 20120 Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000033",
+    "nom": "PLUXEE MAROC",
+    "activites": [
+     "Avantages pour les salariés : chèques-restaurants, chèques-cadeaux"
+    ],
+    "contact": "Aboubakr Boumahdi",
+    "tel": ",+212 520 01 21 21 / +212 5 22 32 10 11",
+    "poste": "Commercial",
+    "fax": "",
+    "email": "aboubakr.boumahdi@pluxeegroup.com",
+    "adresse": "lotissement Attaoufik (Sidi Maarouf) , imm. Yamaha 3°ét. 20270 Casablanca - Maroc",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000034",
+    "nom": "PNEURAMA",
+    "activites": [
+     "Distribution des pneumatiques"
+    ],
+    "contact": "Yassine Merzoug",
+    "tel": "(+212) 522 67 28 81 / +212 666-508670",
+    "poste": "Commercial",
+    "fax": "(+212) 522 67 28 87",
+    "email": "pneurama.maroc@menara.ma / Yassine.Merzoug@gbh.fr",
+    "adresse": "Route Côtière 111- Km 9300 Bd Kahrabaa N°18 Q.I. Sidi Bernoussi - Casablanca - Maroc",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000009",
+    "nom": "POLLUCLEAN",
+    "activites": [
+     "Gestion des déchets",
+     "Nettoyage et dégazage des cuves"
+    ],
+    "contact": "Dalila FADIL",
+    "tel": "+212 661-906048",
+    "poste": "Directrice commerciale",
+    "fax": "",
+    "email": "d.fadil@polluclean.ma",
+    "adresse": "Espace Idriss 353 Bd Mohammed V, Etage 9, Ap 4",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "PORTNET",
+    "nom": "PORTNET",
+    "activites": [
+     "Guichet unique du commerce extérieur"
+    ],
+    "contact": "Youssef Ahouzi",
+    "tel": "+212 520-473100",
+    "poste": "Directeur général",
+    "fax": "+212 520-473101",
+    "email": "contact@portnet.ma",
+    "adresse": "Enceinte portuaire, bâtiment de la Capitainerie, 2e étage, 20000 Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL00031",
+    "nom": "POSE INDUSTRIE",
+    "activites": [
+     "Travaux divers"
+    ],
+    "contact": "Soufiane Jari",
+    "tel": "+212 665-323940",
+    "poste": "Gerant",
+    "fax": "",
+    "email": "poseindustrie@gmail.com",
+    "adresse": "27 Rue Bapaume 8 Etage Bureau A - Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000006",
+    "nom": "PREDICT",
+    "activites": [
+     "Étalonnage des détecteurs de gaz"
+    ],
+    "contact": "Badr-Eddine lidri",
+    "tel": "+ 212 522 78 45 00 / +212 666-172027",
+    "poste": "Commercial",
+    "fax": "212522784503",
+    "email": "b.lidiri@predict.ma",
+    "adresse": "36, Lot Soukaina 2 Sidi Maarouf",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000059",
+    "nom": "PREDICT SARLAU",
+    "activites": [
+     "BUREAU D ETUDES, D ENQUETES ET DE RECHERCHES"
+    ],
+    "contact": "",
+    "tel": "212 522 78 45 00",
+    "poste": "",
+    "fax": "",
+    "email": "badreddine.lidiri@gmail.com",
+    "adresse": "36, Lot Soukaina 2 Sidi Maarouf",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FLO00501",
+    "nom": "PREV BAT NORD",
+    "activites": [
+     "cabinet de conseil et de formation"
+    ],
+    "contact": "",
+    "tel": "+212 661-527072",
+    "poste": "",
+    "fax": "",
+    "email": "a.prevbat@gmail.com",
+    "adresse": "105 BD Rahal Meskini7eme Etage Appartement 71",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000448",
+    "nom": "PRO CLEANERS MAROC",
+    "activites": [
+     "Nettoyage industriel"
+    ],
+    "contact": "",
+    "tel": "",
+    "poste": "",
+    "fax": "",
+    "email": "",
+    "adresse": "13 Ahmed Elmajjati Res Les Alpes 1er Etage N° 8 Quartier Maarif - El Maarif (AR)",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000403",
+    "nom": "PROLOGIS",
+    "activites": [
+     "Ingénierie & Gestion Projets"
+    ],
+    "contact": "Hachimi El Alaoui El Mustapha",
+    "tel": "+212 661-044446",
+    "poste": "Gerant",
+    "fax": "",
+    "email": "m.hachimi@prologis.ma",
+    "adresse": "12, lotiss. Al Massira, bd Riad, 2°ét., appt. 4-28820 Mohammedia",
+    "ville": "Mohammedia",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000476",
+    "nom": "PROPETROLUB SERVICE",
+    "activites": [
+     "Construction des bâtiments et les travaux de génie civil"
+    ],
+    "contact": "Fayçal Rahal",
+    "tel": "+212 662-792157",
+    "poste": "Commercial",
+    "fax": "",
+    "email": "propetrolub.service@gmail.com",
+    "adresse": "99 Zone Industrielle Moulay Rachid Ben M’Sik, Casablanca Maroc",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000447",
+    "nom": "PROTEC FEU",
+    "activites": [
+     "Vente, distribution, l’installation et la maintenance d’extincteur et de matériel de sécurité incendie"
+    ],
+    "contact": "Mohamed Amarir",
+    "tel": "05 22 01 09 11",
+    "poste": "Gerant",
+    "fax": "",
+    "email": "service.commercial@protecfeu.ma",
+    "adresse": "Tarik el kheir, Rue 8, N°62 Sidi Bernoussi, Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FLO00500",
+    "nom": "PSE Engineering",
+    "activites": [
+     "étude, gestion, contrôle et prestations de services pour les acteurs du pétrole, du gaz et de l’eau"
+    ],
+    "contact": "",
+    "tel": "+212 664-419550",
+    "poste": "",
+    "fax": "",
+    "email": "basil.ali@pse-eng.de",
+    "adresse": "22, RUE AL WOUROUD 4 APPT 12 12 20000 Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL00494",
+    "nom": "PWC",
+    "activites": [
+     "Audit financier, conseil, expertise comptable"
+    ],
+    "contact": "Reda Loumany",
+    "tel": "+212 522-999800",
+    "poste": "Gérant",
+    "fax": "+212 522-238870",
+    "email": "",
+    "adresse": "Tour CFC, Lot 57, Casa-Anfa, Hay Hassani, 20100 Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000001",
+    "nom": "Q&Q CONTROL SERVICES MOROCCO",
+    "activites": [
+     "Inventaire de stock"
+    ],
+    "contact": "Nadia Kounima",
+    "tel": "212 523329845",
+    "poste": "Commercial",
+    "fax": "212 523329847",
+    "email": "qqcontrol@qqcontrol.ma nadia.kounima@qqcontrol.ma",
+    "adresse": "428 Rue des Mèrous la Siesta",
+    "ville": "Mohammedia",
+    "pays": "Maroc"
+   },
+   {
+    "id": "GB001",
+    "nom": "REFINITIV LIMITED",
+    "activites": [
+     "Données et informations financières"
+    ],
+    "contact": "",
+    "tel": "+44 20 4530 2000",
+    "poste": "",
+    "fax": "",
+    "email": "",
+    "adresse": "Five Canada Square, Canary Wharf, London E14 5AQ",
+    "ville": "London",
+    "pays": "United Kingdom"
+   },
+   {
+    "id": "",
+    "nom": "REMAR",
+    "activites": [
+     "Mécanique de véhicules"
+    ],
+    "contact": "Ayoub hakimy",
+    "tel": "+212 661 69 27 75",
+    "poste": "Gerant",
+    "fax": "",
+    "email": "direction@remarindustrie.ma",
+    "adresse": "DR LEGOUASSEM FEDALATE BENSLIMANE Code Postal : 13000 Casablanca – MAROC",
+    "ville": "Mohammedia",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000542",
+    "nom": "REMORQUES EQUIPEMENTS",
+    "activites": [
+     "Fabrication de citernes routières, bennes et remorques"
+    ],
+    "contact": "Mostapha Aït Radi",
+    "tel": "+212 522-331828 / +212 522-331815",
+    "poste": "Gérant",
+    "fax": "+212 522-511887",
+    "email": "contact@remorquesequipements.net",
+    "adresse": "Z.I. Ouled Hadda, RP1 km 24, BP 101, 29640 Tit Mellil",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000574",
+    "nom": "RIFAK IMP",
+    "activites": [
+     "Travaux d'imprimerie"
+    ],
+    "contact": "",
+    "tel": "+212 660-253737",
+    "poste": "",
+    "fax": "",
+    "email": "rifakimp@gmail.com",
+    "adresse": "28, avenue Wahda Es Afriquia, Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FLOC00091",
+    "nom": "ROUTE FRERES TRANSPORT",
+    "activites": [
+     "Transport en porte char"
+    ],
+    "contact": "Azzeddine",
+    "tel": "+212 661-256826",
+    "poste": "",
+    "fax": "",
+    "email": "routefrerestransport64@gmail.com",
+    "adresse": "RUE 14 AMAL 2 IMM N 2 ETAGE 3 N 8, SIDI BERNOUSSI, CASABLANCA, Maroc",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FLO00504",
+    "nom": "S2G - S.A.R.L",
+    "activites": [
+     "Études géotechniques et laboratoire BTP"
+    ],
+    "contact": "Tayeb Elkaridi",
+    "tel": "+212 523-315046",
+    "poste": "Gérant",
+    "fax": "+212 523-317149",
+    "email": "contact@s2g.ma",
+    "adresse": "276, zone industrielle Sud-Ouest, 28810 Mohammedia",
+    "ville": "Mohammedia",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FLO00502",
+    "nom": "SAFETY & SKILLS FOR YOU SARLAU",
+    "activites": [
+     "cabinet de conseil et de formation"
+    ],
+    "contact": "adil waguaf",
+    "tel": "+212 619-848586",
+    "poste": "",
+    "fax": "",
+    "email": "adil.waguaf@ss4u.ma",
+    "adresse": "OPERATION AMINE 04 ETAGE 01 APPART 15 IMM BUREAUX",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "",
+    "nom": "SDTM",
+    "activites": [
+     "Transport de messagerie et de marchandises"
+    ],
+    "contact": "Mohamed BENADIM",
+    "tel": "06 63 79 59 96",
+    "poste": "Responsable commercial sdtm",
+    "fax": "",
+    "email": "m.benadim@groupesdtm.com",
+    "adresse": "bd Ahl Loghlam (Sidi Moumen) , Ain Sebaa Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FLOC00511",
+    "nom": "SECAF CONSEIL SARL AU",
+    "activites": [
+     "Conseil et accompagnement des entreprises / Audit et expertise."
+    ],
+    "contact": "Youssef ZEROUALI",
+    "tel": "(+212)6 60 68 57 83",
+    "poste": "Associé gérant",
+    "fax": "",
+    "email": "secaf.conseil@gmail.com",
+    "adresse": "AV HASSAN II, RESIDENCE LES PERLES N° 4, IMM N3, A",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000024",
+    "nom": "SERVOPRES",
+    "activites": [
+     "Mécanique de véhicules",
+     "Fournitures et Maintenance industrielle et pétrolière",
+     "Maintenance des pompes"
+    ],
+    "contact": "Mohamed Rihan",
+    "tel": "06.61.26.62.83 / +212 662-417541",
+    "poste": "Directeur commercial",
+    "fax": "",
+    "email": "ouhallab.servopres@gmail.com / rihane.servopres@gmail.com / laila.servopres@gmail.com",
+    "adresse": "KM 17 ROUTE DE RABAT(EN FACE REGIE TABAC) AIN HARROUDA",
+    "ville": "Mohammedia",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000449",
+    "nom": "SGS MOROCCO",
+    "activites": [
+     "Contrôle technique de véhicules",
+     "Inventaire de stock"
+    ],
+    "contact": "Yassine ABARRI",
+    "tel": "+212 665 33 41 17",
+    "poste": "Business manager",
+    "fax": "",
+    "email": "yassine.abarri@sgs.com",
+    "adresse": "Lot 82, Zone Industrielle ZENATA, Ain Harrouda, Mohammedia, Morocco",
+    "ville": "Mohammedia",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000020",
+    "nom": "SIATRA",
+    "activites": [
+     "Fourniture de matériels pétroliers",
+     "Maintenance des pompes"
+    ],
+    "contact": "Omar Naanaa",
+    "tel": "0661 61 24 19 / 0661 71 43 91 / 0661 61 82 15 / 0661 14 54 29",
+    "poste": "Gerant",
+    "fax": "",
+    "email": "siatra@siatra.ma",
+    "adresse": "Route côtière, ZI Est, Polygone 96, route des Zenâtas Ain Harrouda",
+    "ville": "Mohammedia",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000477",
+    "nom": "SMMA COMMUNICATION",
+    "activites": [
+     "Agence Communication et Marketing Digital"
+    ],
+    "contact": "AIT BARROU MOHAMMED",
+    "tel": "+212 660 36 22 51",
+    "poste": "Chief executive officer",
+    "fax": "",
+    "email": "info@smmalead.com",
+    "adresse": "61, Quartier Industriel Sidi Ghanem Route Safi À côté de la Mouqataâa, Marrakech 40000 Imm Bardia B Appt 1 Av Abou baker Essedik, Marrakech Maroc, 45000",
+    "ville": "Marrakech",
+    "pays": "Maroc"
+   },
+   {
+    "id": "",
+    "nom": "SOCIETE MAROCAINE DE TRAVAIL TEMPORAIRE (MANPOWER)",
+    "activites": [
+     "Intérim et recrutement"
+    ],
+    "contact": "",
+    "tel": "+212 522-959680",
+    "poste": "",
+    "fax": "",
+    "email": "",
+    "adresse": "Tour Végétale Jasmin, 1 rue des Plateformes, Lot N°123, 5e et 6e étages, 20036 Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000481",
+    "nom": "SOCIETE RADIO ELECTRONIQUE MARITIME (SOREMAR)",
+    "activites": [
+     "Équipement et électronique maritimes"
+    ],
+    "contact": "Noureddine Gnaou",
+    "tel": "+212 522-405050",
+    "poste": "Dirigeant",
+    "fax": "+212 522-248236",
+    "email": "soremar@soremar.com",
+    "adresse": "45, rue du Lieutenant Mohamed Mahroud, 20250 Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "",
+    "nom": "SOCOTEC",
+    "activites": [
+     "Contrôle des appareils de levage",
+     "Protection cathodique | Contrôle & Maintenance",
+     "Test d’étanchéité"
+    ],
+    "contact": "Yassine chghaf",
+    "tel": "+212-522401360",
+    "poste": "Directeur département industrie",
+    "fax": "",
+    "email": "yassine.chghaf@socotec.com",
+    "adresse": "SOCOTEC MAROC. 3, route de l' Oasis , Oasis Square 20100 Casablanca - Maroc",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000036",
+    "nom": "SOLUTION ÉLECTROMÉCANIQUE",
+    "activites": [
+     "Maintenance des circuits pneumatiques des véhicules"
+    ],
+    "contact": "Abdelatif",
+    "tel": "06 00 15 47 63",
+    "poste": "Gerant",
+    "fax": "",
+    "email": "contact_sem.agadir@gmail.com",
+    "adresse": "B3, Hay El Jadid Azrou – Aït Melloul",
+    "ville": "Agadir",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000056",
+    "nom": "SRA AFRIQUE",
+    "activites": [
+     "Distribution, intégration de solutions de gestion (ERP …)"
+    ],
+    "contact": "Mohamed tarmidi",
+    "tel": "+212522203667",
+    "poste": "Directeur général",
+    "fax": "+212522203336",
+    "email": "direction-maroc@groupe-sra.fr",
+    "adresse": "12 RUE SABRI BOUJEMAA ETG 1 APPT 6. CASABLANCA",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000575",
+    "nom": "SRM SOUSS-MASSA",
+    "activites": [
+     "Distribution d'eau et d'électricité"
+    ],
+    "contact": "Mohamed Amerzag",
+    "tel": "+212 528-829600",
+    "poste": "Directeur général",
+    "fax": "+212 528-220115",
+    "email": "contact@srm-sm.ma",
+    "adresse": "Rue 18 Novembre, Quartier Industriel, 80000 Agadir",
+    "ville": "Agadir",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000046",
+    "nom": "SRMC",
+    "activites": [
+     "Distribution d'eau et d'électricité"
+    ],
+    "contact": "",
+    "tel": "+212 522-312020",
+    "poste": "",
+    "fax": "",
+    "email": "contact@srm-cs.ma",
+    "adresse": "48, rue Mohamed Diouri, Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL00441",
+    "nom": "STE BIN-GH CONSTRUCTION",
+    "activites": [
+     "Travaux divers"
+    ],
+    "contact": "",
+    "tel": "+212 666-156271",
+    "poste": "",
+    "fax": "",
+    "email": "",
+    "adresse": "Hay Mouatamid Ben Abbad, Talmest, Essaouira",
+    "ville": "Essaouira",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000047",
+    "nom": "STE NOUVELLE IMPREMERIE LOPES",
+    "activites": [
+     "Travaux d'imprimerie"
+    ],
+    "contact": "",
+    "tel": "+212 522-262238 / +212 522-265027",
+    "poste": "",
+    "fax": "+212 522-202573",
+    "email": "snilopes@menara.ma",
+    "adresse": "28 et 30, rue Saad Ibn Abi Ouakas (ex Longwy), 20140 Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "STRATEGIC",
+    "nom": "STRATEGIC",
+    "activites": [],
+    "contact": "",
+    "tel": "",
+    "poste": "",
+    "fax": "",
+    "email": "",
+    "adresse": "",
+    "ville": "",
+    "pays": "Maroc"
+   },
+   {
+    "id": "",
+    "nom": "SURVEILLANCE.COM",
+    "activites": [],
+    "contact": "",
+    "tel": "",
+    "poste": "",
+    "fax": "",
+    "email": "",
+    "adresse": "",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000470",
+    "nom": "TITAN AERO",
+    "activites": [
+     "Conception, fabrication et commercialisation d'équipements d'avitaillement"
+    ],
+    "contact": "David TENZA",
+    "tel": "+33 4 74 02 72 40",
+    "poste": "Gerant",
+    "fax": "",
+    "email": "d.tenza@titan-aero.com",
+    "adresse": "170 rue Clément Ader, Zone Industrielle Nord 69400 Arnas - France",
+    "ville": "Arnas",
+    "pays": "France"
+   },
+   {
+    "id": "FL90001",
+    "nom": "TOTALENERGIES MARKETING MAROC S.A",
+    "activites": [
+     "Distribution de produits pétroliers"
+    ],
+    "contact": "Abdesslam Rhnimi",
+    "tel": "+212 522-431500",
+    "poste": "Directeur général",
+    "fax": "+212 522-274852",
+    "email": "",
+    "adresse": "146, bd Mohamed Zerktouni, 20000 Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "TOTALFRANCE",
+    "nom": "TOTALFRANCE",
+    "activites": [
+     "Distribution de produits pétroliers"
+    ],
+    "contact": "",
+    "tel": "+33 1 41 35 40 00",
+    "poste": "",
+    "fax": "",
+    "email": "",
+    "adresse": "24, cours Michelet, 92800 Puteaux",
+    "ville": "Puteaux",
+    "pays": "France"
+   },
+   {
+    "id": "FL000005",
+    "nom": "TSG SOLUTIONS MAROC",
+    "activites": [
+     "Equipement industriel et pétrolier : Compteurs",
+     "Travaux d'installation électrique",
+     "Maintenance des pompes"
+    ],
+    "contact": "Badr-Eddine Ayad",
+    "tel": "(212) 522 40 40 24/25 / +212 661-457594",
+    "poste": "Commercial",
+    "fax": "",
+    "email": "b.ayad@tsg-solutions.com",
+    "adresse": "209 Bd Moulay Ismaïl, Roches Noires",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "",
+    "nom": "UNION AUTO SERVICE",
+    "activites": [
+     "Distribution des pneumatiques"
+    ],
+    "contact": "Imane Gdach",
+    "tel": "+212 (0) 668 651 609",
+    "poste": "Commercial",
+    "fax": "",
+    "email": "i.gdach@uas.ma",
+    "adresse": "Km 17,5 Route principale Ain-Harrouda, Casablanca - Maroc",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000035",
+    "nom": "VEOS",
+    "activites": [
+     "Gestion des déchets"
+    ],
+    "contact": "Youssef BENHLIMA",
+    "tel": "0639380960",
+    "poste": "Directeur commercial",
+    "fax": "",
+    "email": "youssef.benhlima@veolia.com",
+    "adresse": "4 RUE OUAD ZIZ 3EME ETG APPT 7, RABAT, Maroc",
+    "ville": "Rabat",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL90002",
+    "nom": "VIVO ENERGY MAROC S.A",
+    "activites": [
+     "Distribution de produits pétroliers"
+    ],
+    "contact": "Matthias de Larminat",
+    "tel": "+212 522-972727 / +212 522-762309",
+    "poste": "Directeur général",
+    "fax": "+212 522-972777",
+    "email": "ma-nouscontacter@vivoenergy.com",
+    "adresse": "Imm. Zénith II, Lot. Attaoufik, Sidi Maarouf, 20190 Casablanca",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   },
+   {
+    "id": "FL000027",
+    "nom": "ZAZDEZIGN",
+    "activites": [
+     "Architecte d'intérieur"
+    ],
+    "contact": "Salma el mesbahi",
+    "tel": "0617234234",
+    "poste": "Architecte d'intérieur",
+    "fax": "0522360343",
+    "email": "salma.elmesbahi@gmail.com",
+    "adresse": "96 Bd Anfa Etage 7 Appartement 71 Anfa",
+    "ville": "Casablanca",
+    "pays": "Maroc"
+   }
+  ]
+ },
  "notation": {}
 }
